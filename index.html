@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulários Inteligentes</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>Formulários Inteligentes</h1>
+            <p>Validação de Dados</p>
+        </header>
+             <section class="card">
+
+            <h2>Cadastro para Inscrição</h2>
+            <form>
+                <label for="nome">Nome</label>
+                <input type="text" id="nome" placeholder="Digite seu nome">
+
+                <label for="idade">Idade</label>
+                <input type="number" id="idade" placeholder="Digite sua idade">
+
+                <label for="nivel">Nível de Experiência (1 a 10)</label>
+                <input type="number" id="nivel" min="1" max="10" placeholder="Ex: 8">
+
+                <button type="button" onclick="validar()">
+                    Enviar Inscrição
+                </button>
+            </form>
+            <p id="mensagem" class="mensagem"></p>
+        </section>
+
+        <section class="card">
+
+            <h2>Validação de Senha</h2>
+            <form>
+                <label for="nome1">Nome</label>
+                <input type="text" id="nome1" placeholder="Digite seu nome">
+
+                <label for="senha1">Senha</label>
+                <input type="password" id="senha1" placeholder="Mínimo de 8 caracteres">
+
+                <label for="senha2">Confirmar Senha</label>
+                <input type="password" id="senha2" placeholder="Repita sua senha">
+
+                <button type="button" onclick="validarDesafio1()">
+                    Confirmar
+                </button>
+
+            </form>
+
+            <p id="mensagem1" class="mensagem"></p>
+
+        </section>
+
+        <section class="card">
+            <h2>Desconto Especial</h2>
+            <form>
+                <label for="nome2">Nome</label>
+                <input type="text" id="nome2" placeholder="Digite seu nome">
+
+                <label for="idade2">Idade</label>
+                <input type="number" id="idade2" placeholder="Digite sua idade">
+
+                <div class="check">
+
+                    <input type="checkbox" id="aluno">
+
+                    <label for="aluno">
+                        Sou estudante
+                    </label>
+
+                </div>
+
+                <button type="button" onclick="validarDesafio2()">
+                    Verificar Desconto
+                </button>
+
+            </form>
+
+            <p id="mensagem2" class="mensagem"></p>
+
+        </section>
+
+        <section class="card">
+
+            <h2>Verificação Final</h2>
+
+            <form>
+
+                <label for="nome3">Nome</label>
+                <input type="text" id="nome3" placeholder="Digite seu nome">
+
+                <label for="idade3">Idade</label>
+                <input type="number" id="idade3" placeholder="Digite sua idade">
+
+                <button type="button" onclick="validarDesafio3()">
+                    Validar Dados
+                </button>
+
+            </form>
+
+            <p id="mensagem3" class="mensagem"></p>
+
+        </section>
+
+    </div>
+
+    <script src="index.js"></script>
+
+</body>
+</html>

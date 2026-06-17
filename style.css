@@ -1,0 +1,138 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body{
+    background:linear-gradient(135deg,#2d1b4e,#4b2c6d,#6d214f);
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:40px;
+}
+.container{
+    width:100%;
+    max-width:900px;
+    background:#ececec;
+    border-radius:20px;
+    padding:35px;
+    box-shadow:0 15px 40px rgba(0,0,0,.35);
+}
+h1{
+    text-align:center;
+    color:#5b1f78;
+    margin-bottom:10px;
+    font-size:35px;
+}
+.subtitulo{
+    text-align:center;
+    color:#666;
+    margin-bottom:35px;
+    font-size:18px;
+}
+form{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+.grupo{
+    display:flex;
+    flex-direction:column;
+}
+.grupo label{
+    margin-bottom:8px;
+    font-weight:600;
+    color:#4b2c6d;
+}
+input,
+select,
+textarea{
+    padding:14px;
+    border:2px solid #c9c9c9;
+    border-radius:10px;
+    font-size:16px;
+    transition:.3s;
+    background:white;
+}
+input:focus,
+select:focus,
+textarea:focus{
+    outline:none;
+    border-color:#7a2bb8;
+    box-shadow:0 0 12px rgba(122,43,184,.35);
+}
+.duplo{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+}
+button{
+    margin-top:10px;
+    padding:16px;
+    border:none;
+    border-radius:12px;
+    background:linear-gradient(90deg,#7a2bb8,#5b1f78,#8b2348);
+    color:white;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.35s;
+}
+button:hover{
+    transform:translateY(-3px);
+    box-shadow:0 10px 25px rgba(0,0,0,.3);
+}
+button:active{
+    transform:scale(.98);
+}
+
+#resultado{
+    margin-top:30px;
+    padding:20px;
+    border-radius:12px;
+    background:#ffffff;
+    border-left:6px solid #7a2bb8;
+    color:#333;
+    display:none;
+    animation:aparecer .5s;
+}
+@keyframes aparecer{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+@media(max-width:768px){
+    .container{
+        padding:25px;
+    }
+    h1{
+        font-size:28px;
+    }
+    .duplo{
+        grid-template-columns:1fr;
+    }
+}
+@media(max-width:480px){
+    body{
+        padding:15px;
+    }
+    .container{
+
+        padding:18px;
+    }
+    h1{
+        font-size:24px;
+    }
+    button{
+
+        font-size:16px;
+
+    }
+}
